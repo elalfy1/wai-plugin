@@ -39,6 +39,21 @@
 | `start-studio` | Explain wai Studio at $200 per user a month and help a clinic start. |
 | `transcribe-a-recording` | Write down an MP3, M4A, WAV or other recording with each speaker numbered. |
 
+## Tools
+
+| Tool | What it does |
+|---|---|
+| `get_wai_overview` | What wai does in a clinic, the plans and how to start |
+| `request_demo` | Sends a demo request, after the person agrees |
+| `list_plans` | Every plan with its price |
+| `get_plan` | One plan in full |
+| `start_checkout` | The sign-up link for a plan. Charges nothing |
+| `get_trust` | Security, privacy and clinical safety record |
+| `check_integration` | Whether wai connects to a named system |
+| `get_clinician_sign_in` | How a clinician signs in to their own account |
+| `see_a_clinician` | Finds a licensed wai clinic and shows what would be shared |
+| `share_with_clinician` | Shares a summary with that clinic, after the person agrees |
+
 ## What it connects to
 
 One address, `https://www.wellnessa-i.com/api/mcp`. It needs no key and no sign in. The plugin runs no code on your computer and has no hooks or scripts.
