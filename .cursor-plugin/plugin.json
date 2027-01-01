@@ -1,6 +1,6 @@
 {
   "name": "wai",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "The clinic platform for notes, letters and the front desk. Draft clinic letters, referrals and discharge summaries, tidy notes, suggest codes, write up incidents and clear the inbox, all for a clinician to check and sign. Studio is $200 per user a month.",
   "author": {
     "name": "wai"

@@ -8,8 +8,10 @@ description: Turn an MP3 or another recording of a consultation or dictation int
 1. Ask the clinician whether everyone recorded agreed to it. Go no further without a yes.
 2. Ask who the letter is for.
 3. Call draft_letter_from_recording with kind clinic_letter, the link to the recording as audio_url, addressed_to and consent_confirmed.
-4. Show the letter, then everything in missing, as questions for the clinician.
+4. Show the letter, then everything in to_check and everything in missing, as questions for the clinician. to_check holds figures and statements that were not found in the recording. An empty to_check does not mean the draft is right, so never say that it is.
 5. Make the changes they ask for. They check it against the recording and sign.
+
+When they ask where a line came from, give its quote in evidence, word for word. When they need the consultation note as well, call scribe_visit instead, which hears the recording once for both.
 
 If transcribe_audio is not in your list of tools, or answers sign_in_required, say that recordings are written down inside the clinician's own wai account. Call get_clinician_sign_in and give them the steps. If they already have a transcript, carry on from that.
 

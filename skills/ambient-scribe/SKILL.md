@@ -10,6 +10,8 @@ description: Explain and set up ambient scribing, where wai writes the note duri
 3. Call check_integration for that system and say exactly what moves and what does not.
 4. If their clinic is on wai, call get_clinician_sign_in. If not, call get_plan with clinician, give the price, and use start_checkout when they are ready.
 
+Once they are signed in, read_transcript gives what was said in a visit, transcript_checks_list the words that were heard two ways, and read_note_draft the note as it is written. Use them only when they are in your list of tools.
+
 Everyone in the room is told and agrees before anything is recorded.
 
 ## Always

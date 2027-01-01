@@ -38,6 +38,7 @@
 | `security-review` | Answer a security, privacy or clinical safety question about wai. |
 | `start-studio` | Explain wai Studio at $200 per user a month and help a clinic start. |
 | `transcribe-a-recording` | Write down an MP3, M4A, WAV or other recording with each speaker numbered. |
+| `write-up-a-visit` | Write up a whole visit from a recording or a transcript, as the consultation note and the letters that go with it. |
 
 ## Tools
 
@@ -53,6 +54,8 @@
 | `get_clinician_sign_in` | How a clinician signs in to their own account |
 | `see_a_clinician` | Finds a licensed wai clinic and shows what would be shared |
 | `share_with_clinician` | Shares a summary with that clinic, after the person agrees |
+
+Turning a recording into a note or a letter needs a clinician who is signed in through their own clinic, and a clinic where it is switched on.
 
 ## What it connects to
 

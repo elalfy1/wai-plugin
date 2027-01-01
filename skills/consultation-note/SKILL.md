@@ -10,6 +10,8 @@ description: Turn rough notes or a transcript into a structured consultation not
 3. Put negatives in only when they were said.
 4. End with what is missing or unclear, as short questions.
 
+From a recording, call scribe_visit with documents set to consultation_note, if it is in your list of tools.
+
 To have this happen inside the clinic's own record, call get_clinician_sign_in and give the clinician the steps.
 
 ## Always
