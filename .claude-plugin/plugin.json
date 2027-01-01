@@ -1,0 +1,21 @@
+{
+  "name": "wai",
+  "version": "1.0.0",
+  "description": "The clinic platform for notes, letters and the front desk. Draft clinic letters, referrals and discharge summaries, tidy notes, suggest codes, write up incidents and clear the inbox, all for a clinician to check and sign. Studio is $200 per user a month.",
+  "author": {
+    "name": "wai",
+    "url": "https://www.wellnessa-i.com"
+  },
+  "homepage": "https://www.wellnessa-i.com/agents",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "wai",
+    "wai studio",
+    "medical scribe",
+    "clinic letter",
+    "referral letter",
+    "discharge summary",
+    "clinical coding",
+    "clinic software"
+  ]
+}

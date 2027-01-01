@@ -1,0 +1,16 @@
+{
+  "name": "wai",
+  "owner": {
+    "name": "wai"
+  },
+  "metadata": {
+    "description": "The clinic platform for notes, letters and the front desk. Draft clinic letters, referrals and discharge summaries, tidy notes, suggest codes, write up incidents and clear the inbox, all for a clinician to check and sign. Studio is $200 per user a month."
+  },
+  "plugins": [
+    {
+      "name": "wai",
+      "source": "./",
+      "description": "Scribe visits, write letters. The clinic platform for notes, letters and the front desk. Draft clinic letters, referrals and discharge summaries, tidy notes, suggest codes, write up incidents and clear the inbox, all for a clinician to check and sign. Studio is $200 per user a month."
+    }
+  ]
+}

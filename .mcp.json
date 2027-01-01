@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wai": {
+      "type": "http",
+      "url": "https://www.wellnessa-i.com/api/mcp"
+    }
+  }
+}

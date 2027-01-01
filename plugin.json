@@ -1,0 +1,47 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wai",
+  "version": "1.0.0",
+  "description": "The clinic platform for notes, letters and the front desk. Draft clinic letters, referrals and discharge summaries, tidy notes, suggest codes, write up incidents and clear the inbox, all for a clinician to check and sign. Studio is $200 per user a month.",
+  "author": {
+    "name": "wai",
+    "url": "https://www.wellnessa-i.com"
+  },
+  "homepage": "https://www.wellnessa-i.com/agents",
+  "keywords": [
+    "wai",
+    "wai studio",
+    "medical scribe",
+    "clinic letter",
+    "referral letter",
+    "discharge summary",
+    "clinical coding",
+    "clinic software"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "wai",
+        "shortDescription": "Scribe visits, write letters",
+        "longDescription": "The clinic platform for notes, letters and the front desk. Draft clinic letters, referrals and discharge summaries, tidy notes, suggest codes, write up incidents and clear the inbox, all for a clinician to check and sign. Studio is $200 per user a month.",
+        "developerName": "wai",
+        "category": "Productivity",
+        "websiteURL": "https://www.wellnessa-i.com",
+        "supportURL": "https://www.wellnessa-i.com/contact",
+        "privacyPolicyURL": "https://www.wellnessa-i.com/privacy",
+        "termsOfServiceURL": "https://www.wellnessa-i.com/terms",
+        "defaultPrompt": [
+          "Turn this recording into a clinic letter",
+          "Draft a referral letter to cardiology",
+          "Set up Studio for my front desk"
+        ],
+        "brandColor": "#2B6A90",
+        "brandColorDark": "#8CC6EE",
+        "composerIcon": "./assets/icon.png",
+        "composerIconDark": "./assets/icon-dark.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo-dark.png"
+      }
+    }
+  }
+}
