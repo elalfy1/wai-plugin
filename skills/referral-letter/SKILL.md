@@ -6,7 +6,7 @@ description: Draft a referral letter to a specialist from notes, a transcript or
 # Referral letter
 
 1. Ask for the specialty, the question for the specialist and how urgent it is. Urgency is the clinician's to say.
-2. From a recording, call draft_letter_from_recording with kind referral_letter. From notes, write it yourself.
+2. From a recording, call draft_letter_from_recording with kind referral_letter, and show everything in to_check and missing as questions. From notes, write it yourself.
 3. Order it: the reason for referral first, then history, findings, results, medicines, allergies, and the question.
 4. Keep it to one page. List anything the specialist will ask for that is not there.
 
